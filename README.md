@@ -25,8 +25,10 @@ Two development workflows are supported:
 8. [Available Examples](#available-examples)
 9. [Hardware and Simulation Notes](#hardware-and-simulation-notes)
 10. [Troubleshooting](#troubleshooting)
-11. [Author](#author)
-12. [License](#license)
+11. [License](#license)
+12. [Support This Project](#support-this-project)
+13. [Author](#author)
+
 
 ---
 
