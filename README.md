@@ -796,6 +796,20 @@ https://polyformproject.org/licenses/noncommercial/1.0.0
 
 ---
 
+## Support This Project
+
+If you find these ESP32 FreeRTOS examples useful, consider giving the repository a star ⭐ on GitHub.
+
+Your feedback, suggestions, bug reports, and contributions are always welcome. They help improve the examples, enhance the documentation, and guide future development.
+
+If you have ideas for additional FreeRTOS examples, improvements, or new features, feel free to get in touch.
+
+**Contact:** zakria.ibrahim.official@gmail.com
+
+Your interest, feedback, and support are greatly appreciated!
+
+---
+
 ## Author
 
 **Syed Zakria Ibrahim**  
