@@ -1,5 +1,7 @@
 # ESP32 FreeRTOS Examples – Visual Studio Code, PlatformIO & GUI
 
+![ESP32 FreeRTOS Examples](assets/esp32-freertos-banner.png)
+
 A comprehensive collection of ESP32-based FreeRTOS examples demonstrating real-time operating system concepts, task management, multitasking, task scheduling, inter-task communication, synchronization mechanisms, and embedded software development using PlatformIO and Visual Studio Code.
 
 The repository contains 12 progressively structured examples, ranging from fundamental FreeRTOS synchronization mechanisms to an integrated industrial production-line controller.
